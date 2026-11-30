@@ -1,0 +1,234 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Anshika &amp; Aishmeet – Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&amp;family=Playfair+Display:ital,wght@0,500;0,700;1,500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--w:#6e1f2f;--g:#c9a24a;--gl:#f3dc9a;--iv:#fff8ee;--bl:#f8dfe3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html,body{min-height:100%;overflow-x:hidden;margin:0;background:var(--bl);font-family:Montserrat,'Noto Sans Devanagari',sans-serif;color:var(--w);-webkit-tap-highlight-color:transparent}
+*{box-sizing:border-box}
+h1,h2,h3,.pf{font-family:'Playfair Display',Georgia,serif;font-weight:500;margin:0}
+.gold{background:linear-gradient(90deg,#b8862f,#f6e3a1,#b8862f);-webkit-background-clip:text;background-clip:text;color:transparent}
+#bk{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 40%,#fff4f4,var(--bl) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 1s;overflow:hidden}
+#bk.out{opacity:0;pointer-events:none}
+.rose{position:absolute;width:30vw;max-width:150px;animation:fl 6s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateY(-8px) rotate(6deg)}}
+.book{width:62vw;max-width:270px;aspect-ratio:3/4.2;position:relative;perspective:1200px;cursor:pointer;margin-top:4vh;filter:drop-shadow(0 18px 18px rgba(60,10,20,.5))}
+.pg{position:absolute;inset:0;background:var(--iv);border-radius:3px 8px 8px 3px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:15px;padding:10px}
+.cv{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;transition:transform 1.5s cubic-bezier(.6,.1,.2,1)}
+.open .cv{transform:rotateY(-165deg)}
+.cf,.cb{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:3px 8px 8px 3px}
+.cf{background:radial-gradient(circle at 30% 25%,#9a3347,var(--w) 55%,#43101c);display:flex;align-items:center;justify-content:center;box-shadow:inset 8px 0 12px rgba(0,0,0,.35)}
+.cf:before{content:"";position:absolute;inset:10px;border:2px solid var(--g);border-radius:4px;box-shadow:inset 0 0 0 4px #6e1f2f,inset 0 0 0 5px var(--g)}
+.cb{transform:rotateY(180deg);background:#f4e6d2}
+.gn{width:54px;height:54px;color:var(--g)}
+.cf .gn{width:44%;height:auto;filter:drop-shadow(0 0 6px rgba(243,220,154,.6))}
+.hint{margin-top:34px;letter-spacing:3px;font-size:12px;text-transform:uppercase;animation:pu 2s infinite}
+@keyframes pu{50%{opacity:.35}}
+#pt{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.p{will-change:transform;position:absolute;top:-30px;width:14px;height:18px;background:linear-gradient(135deg,#f9b8c4,#e5677f);border-radius:150% 0 150% 0;animation:fa linear infinite}
+@keyframes fa{to{transform:translate(40px,110vh) rotate(540deg)}}
+#mu{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));right:10px;z-index:70;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--g);background:rgba(110,31,47,.9);color:var(--gl);font-size:16px;display:none}
+#m{display:none}
+#m.on{display:block}
+.s{min-height:100dvh;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:46px 22px 30px;overflow:hidden}
+.s.v{opacity:1}
+.gar{position:absolute;top:0;left:0;right:0;height:38px;background:radial-gradient(circle at 50% 55%,#ffc107 0 6px,#f57c00 7px 10px,transparent 11px) 0 0/24px 38px repeat-x}
+.gar:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:#8a5a14}
+.lbl{font-size:11px;letter-spacing:4px;text-transform:uppercase;margin:0 0 10px}
+.fr{border:1.5px solid var(--g);outline:1.5px solid var(--g);outline-offset:4px;border-radius:6px}
+/* s2 */
+#s2{background:var(--iv)}
+@keyframes zm{to{transform:scale(1.18)}}
+#s2>*:not(.ph){position:relative;z-index:2}
+#s2{padding-top:44px;padding-bottom:16px}
+#s2 .t{font-size:11px;letter-spacing:3px;text-transform:uppercase;margin:4px 0}
+#s2 .sm{font-size:12px;line-height:1.5;margin:2px 0}
+.nm{font-size:clamp(29px,9vw,40px);min-height:1.25em;margin:2px 0}
+.am{font-size:36px;line-height:1}
+.msg{font-style:italic;font-size:12.5px;line-height:1.5;margin:8px 8px 0;max-width:330px}
+/* s3 */
+#s3{background:linear-gradient(#fff3ec,var(--bl))}
+.rod{width:86%;max-width:340px;height:14px;border-radius:8px;background:linear-gradient(#f6e3a1,#a87a25);box-shadow:0 3px 6px rgba(0,0,0,.3)}
+.pap{width:80%;max-width:310px;display:grid;grid-template-rows:0fr;transition:grid-template-rows 1.4s ease;background:linear-gradient(90deg,#f1dcae,#fff6dc 15%,#fff6dc 85%,#f1dcae);box-shadow:0 8px 16px rgba(0,0,0,.25)}
+.pap.o{grid-template-rows:1fr}
+.pap>div{overflow:hidden;min-height:0}
+.pin{padding:16px 10px;border-left:2px solid var(--g);border-right:2px solid var(--g)}
+.cd{display:flex;gap:6px;justify-content:center;margin:12px 0}
+.cd div{background:var(--w);color:var(--gl);border-radius:6px;padding:6px 0;width:54px;font-family:'Playfair Display';font-size:20px}
+.cd small{display:block;font-family:Montserrat;font-size:8px;letter-spacing:1px;text-transform:uppercase}
+.btn{display:inline-block;background:linear-gradient(135deg,#8a2a3d,var(--w));color:var(--gl);border:1.5px solid var(--g);border-radius:30px;padding:10px 20px;font:600 11px Montserrat;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;margin:4px}
+.btn.l{background:transparent;color:var(--w)}
+.tw{display:flex;flex-direction:column;align-items:center;touch-action:none;cursor:grab;margin-top:-2px;position:relative}
+.tw i{width:2px;height:34px;background:var(--g)}
+.tw b{width:22px;height:46px;background:linear-gradient(90deg,#a87a25,#f6e3a1,#a87a25);border-radius:50% 50% 30% 30%;box-shadow:0 4px 6px rgba(0,0,0,.3)}
+.fg{position:absolute;right:-34px;bottom:0;font-size:30px;animation:pl 1.4s infinite}
+@keyframes pl{50%{transform:translateY(14px)}}
+/* s4 */
+#s4{background:linear-gradient(#fff,var(--bl))}
+.car{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:18px 12vw 26px;perspective:900px;overscroll-behavior-x:contain;scrollbar-width:none}
+.car::-webkit-scrollbar{display:none}
+.cd4{flex:0 0 76vw;max-width:300px;scroll-snap-align:center;border-radius:14px;background:var(--iv);box-shadow:0 12px 22px rgba(80,20,30,.3);overflow:hidden;text-align:center;border:1.5px solid var(--g)}
+.ill{height:130px;display:flex;align-items:center;justify-content:center;font-size:44px;letter-spacing:6px}
+.cd4 .bd{padding:12px 14px 16px;font-size:12.5px;line-height:1.55}
+.cd4 h3{font-size:25px}
+.cd4 p{margin:3px 0}
+.sw{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:4px;border:1px solid #0003}
+/* s5 */
+#s5{background:var(--iv);padding-left:0;padding-right:0}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{flex:0 0 100%;scroll-snap-align:center;margin:0;padding:0 22px}
+.gal img{width:100%;height:58dvh;object-fit:cover;border-radius:120px 120px 10px 10px;border:3px solid var(--g);display:block}
+.gal figcaption{font-family:'Playfair Display';font-style:italic;font-size:17px;margin-top:12px}
+.dots{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#c9a24a66;transition:.3s}
+.dots i.a{background:var(--w);transform:scale(1.4)}
+/* s6 */
+#s6{background:radial-gradient(circle at 50% 30%,#8b2a3e,#4a0f1b 80%);color:var(--gl)}
+#s6 .big{font-size:38px;line-height:1.15;margin:6px 0 16px}
+#s6 p{margin:5px 0;font-size:14px;letter-spacing:1px}
+.sp{position:absolute;width:5px;height:5px;background:#fff4c2;border-radius:50%;box-shadow:0 0 8px 2px #f3dc9a;animation:tw 2.5s infinite}
+@keyframes tw{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+/* s7 */
+#s7{background:linear-gradient(var(--bl),#fff)}
+.lc{width:100%;max-width:330px;background:var(--iv);border-radius:14px;padding:10px 10px 12px;margin:8px 0;box-shadow:0 8px 18px rgba(80,20,30,.2);border:1.5px solid var(--g)}
+.lc h3{font-size:20px;margin:6px 0 2px}.lc p{font-size:12px;margin:2px 0 6px;line-height:1.4}
+.mp{display:block;border-radius:10px;overflow:hidden}.mp svg{display:block;width:100%;height:auto}
+/* s8 */
+#s8{background:radial-gradient(circle at 50% 35%,#fff4f4,var(--bl))}
+#s8 h2{font-size:30px;line-height:1.25;margin:14px 0}
+#toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--w);color:var(--gl);padding:9px 18px;border-radius:20px;font-size:12px;z-index:90;opacity:0;transition:.4s;pointer-events:none}
+#toast.on{opacity:1}
+@media(min-width:700px){.book{max-width:300px}.cd4{flex-basis:300px}.car{padding:18px calc(50% - 150px) 26px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important}}
+.hp{justify-content:flex-end}
+.hp>*:not(.ph):not(.gar):not(.cap):not(.rose){position:relative;z-index:2}
+.gar{z-index:3}
+.cap{position:absolute;top:50px;left:0;right:0;z-index:3;margin:0;padding:0 20px;font:italic 500 16px 'Playfair Display',serif;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.ph{position:absolute;top:0;left:50%;width:min(100%,520px);transform:translateX(-50%);z-index:0;pointer-events:none}
+.ph img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.ph.w{opacity:.4}
+main .rose{animation:none}
+#s8{padding-bottom:190px}
+.pn{background:rgba(255,248,238,.7);font-weight:600;text-shadow:0 0 8px rgba(255,248,238,.95);border:1.5px solid var(--g);border-radius:16px;padding:18px 16px;width:100%;max-width:360px;color:var(--w);box-shadow:0 6px 16px rgba(80,20,30,.2)}
+.pn .gold{background:none;color:var(--w);-webkit-text-fill-color:var(--w)}
+.pn h2{margin:10px 0}
+.hp>.lbl,.hp>h2{background:rgba(255,248,238,.9);padding:6px 14px;border-radius:20px}
+.hp>h2{margin-bottom:6px}
+.ill{height:120px;background:radial-gradient(circle at 50% 130%,#a03348,var(--w) 62%,#43101c);font-size:24px;letter-spacing:0;border-bottom:2px solid var(--g)}
+.ill b{font-size:24px}
+.ill.pic{height:170px;display:block;padding:0}
+.ill.pic img{width:100%;height:100%;object-fit:cover;object-position:46% var(--y,40%);display:block}
+.cd4 .bd p{margin:6px 0}
+.cd4 h3{margin-bottom:8px}
+.lc .btn{padding:10px 14px;font-size:10.5px;margin:4px 2px}
+.hp{padding-top:112px}
+.hp>.lbl{margin-bottom:10px}
+.hp>h2{margin:0 0 10px}
+@media(max-height:720px){#s2 .sm{font-size:11px;line-height:1.4}#s2 .nm{font-size:26px}#s2 .am{font-size:28px}#s2 .msg{font-size:11.5px;margin-top:4px}}
+.hp{padding-top:56px;justify-content:center}
+.cap{position:static;margin:6px 0 14px;padding:0;font:italic 500 18px 'Playfair Display',serif;color:var(--w);text-shadow:none}
+.pn{background:rgba(255,248,238,.92);text-shadow:none}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs><radialGradient id="rg" cx=".4" cy=".35"><stop offset="0" stop-color="#e0647c"/><stop offset=".6" stop-color="#a02a40"/><stop offset="1" stop-color="#55101e"/></radialGradient></defs>
+<symbol id="rs" viewBox="0 0 100 100"><circle cx="50" cy="50" r="47" fill="url(#rg)"/><g fill="none" stroke="#f7a9b7" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round"><path d="M50 50m-6 0a6 6 0 1 1 6 6a12 12 0 1 1-12-12a19 19 0 1 1 19 19a27 27 0 1 1-27-27a35 35 0 1 1 35 35"/><path d="M20 30q10-14 30-14M80 70q-10 14-30 14" stroke="#3c0a14" stroke-opacity=".4"/></g></symbol>
+<symbol id="gs" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M36 28L50 10l14 18"/><circle cx="50" cy="44" r="16"/><path d="M35 38C10 24 6 64 31 64M65 38c25-14 29 26 4 26"/><path d="M50 50c0 20-10 30 2 38 9 5 14-3 8-8"/><path d="M43 41h.1M57 41h.1" stroke-width="5"/></g></symbol></svg>
+<div id="pt"></div><button id="mu" aria-label="Music">♪</button><div id="toast"></div>
+
+<div id="bk">
+<svg class="rose" style="top:-3%;left:-6%"><use href="#rs"/></svg><svg class="rose" style="top:6%;right:-8%;width:24vw;animation-delay:-2s"><use href="#rs"/></svg>
+<svg class="rose" style="bottom:-2%;left:-5%;width:26vw;animation-delay:-3s"><use href="#rs"/></svg><svg class="rose" style="bottom:4%;right:-7%;animation-delay:-1s"><use href="#rs"/></svg>
+<div class="book" id="book"><div class="pg"><svg class="gn"><use href="#gs"/></svg><div class="pf" style="margin-top:8px">Shubh Vivah</div></div>
+<div class="cv"><div class="cf"><svg class="gn"><use href="#gs"/></svg></div><div class="cb"></div></div></div>
+<div class="hint">Tap the Book to Open</div></div>
+
+<main id="m">
+<section class="s" id="s2"><div class="ph w"><img src="photos/couple-background.webp" alt=""></div><div class="gar"></div>
+<svg class="gn"><use href="#gs"/></svg>
+<p class="t">Together with Their Families</p>
+<p class="sm"><b>Smt. Shanti Devi &amp; Sh. Sureshchand Yadav</b> (Dadi &amp; Dadu)</p>
+<h1 class="nm" id="n1"></h1>
+<p class="sm">Daughter of<br><b>Mr. Amit Yadav &amp; Mrs. Manmeet Kaur</b></p>
+<div class="am pf gold">&amp;</div>
+<h1 class="nm" id="n2"></h1>
+<p class="sm">Son of<br><b>Mr. Manjeet Singh &amp; Mrs. Gurpreet Kaur</b></p>
+<p class="msg">With the blessings of Waheguru and our elders, we joyfully invite you to bless the union of our children. Aapki upasthiti hamari khushiyon ko poora karegi.</p>
+</section>
+
+<section class="s hp" id="s3"><div class="gar"></div><p class="cap">Two hearts, one beautiful forever</p>
+<p class="lbl">Save the Date</p>
+<div class="rod"></div>
+<div class="pap" id="pap"><div><div class="pin">
+<svg class="gn"><use href="#gs"/></svg>
+<h2 style="font-size:24px">Sunday</h2><h2 class="pf" style="font-size:30px">20 December 2026</h2>
+<p style="font-size:12px;margin:6px 0">Muhurat · Pheras at <b>10:00 AM</b></p>
+<p style="font-size:11px;margin:0">🌹 Gurudwara Singh Sabha, Punjabi Bagh 🌹</p>
+<div class="cd" id="cd"></div>
+<a class="btn" id="cal" target="_blank" rel="noopener">Add to Calendar</a></div></div></div>
+<div class="tw" id="tw"><i></i><b></b><span class="fg" id="fg">👆</span></div>
+<p class="lbl" id="th" style="margin-top:18px">Tap or pull the tassel</p>
+</section>
+
+<section class="s hp" id="s4"><div class="gar"></div><p class="cap">Every colour looks better with you</p>
+<p class="lbl">Wedding Functions</p><h2 style="font-size:28px">Join Our Celebrations</h2>
+<div class="car" id="car">
+<div class="cd4"><div class="ill pic" style="--y:44%"><img src="photos/haldi-mehndi.jpg" alt=""></div><div class="bd"><h3>Haldi &amp; Mehndi</h3><p><b>Saturday, 19 December 2026</b></p><p>Time: 4:00 PM onwards</p><p>Hotel Aman Deluxe</p></div></div>
+<div class="cd4"><div class="ill pic"><img src="photos/wedding-pheras.jpg" alt=""></div><div class="bd"><h3>Wedding &amp; Pheras</h3><p><b>Sunday, 20 December 2026</b></p><p>Pheras: 10:00 AM</p><p>Gurudwara Singh Sabha, Punjabi Bagh</p></div></div>
+</div><p class="lbl" style="opacity:.6">← Swipe →</p></section>
+
+
+
+<section class="s hp" id="s7"><div class="gar"></div><p class="cap">Wherever we go, home is you</p>
+<p class="lbl">Wedding Location</p><div id="loc"></div></section>
+
+<section class="s hp" id="s8"><div class="gar"></div><p class="cap">And the best is yet to come</p>
+<div class="pn"><svg class="gn"><use href="#gs"/></svg>
+<h2 class="gold">WE CAN’T WAIT TO CELEBRATE WITH YOU!</h2>
+<p class="pf" style="font-style:italic;font-size:18px">Anshika &amp; Aishmeet</p>
+<p style="font-size:13px;margin-top:14px">With love,<br><b>the Yadav’s and Kharbanda families</b></p>
+<div style="position:relative;z-index:2;width:100%;max-width:340px;margin-top:14px"><p class="lbl" style="margin-bottom:4px">With Best Compliments From</p><p class="pf" style="font-style:italic;font-size:15px;margin:0 0 6px">Welcomed by</p>
+<div style="display:flex;justify-content:space-between;gap:12px;font-size:13px;line-height:1.7"><div style="text-align:left">Kartikey<br>Megatron<br>Ansh<br>Krishna<br>Gopal</div><div style="text-align:right">Ajit Kumar<br>Manoj Yadav<br>Ashish Yadav<br>Arun<br>Sagar</div></div></div></div>
+<svg class="rose" style="bottom:-3%;left:-5%"><use href="#rs"/></svg><svg class="rose" style="bottom:-3%;right:-5%;animation-delay:-2s"><use href="#rs"/></svg></section>
+</main>
+<audio id="au" loop preload="none" src="song.mp3"></audio>
+<script>
+const $=s=>document.querySelector(s),au=$('#au'),m=$('#m');
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1800)}
+// petals
+const pt=$('#pt');for(let i=0;i<6;i++){const p=document.createElement('div');p.className='p';p.style.cssText=`left:${Math.random()*100}%;animation-duration:${7+Math.random()*7}s;animation-delay:${-Math.random()*12}s;opacity:.85;transform:scale(${.6+Math.random()*.7})`;pt.appendChild(p)}
+pt.style.display='none';
+// sparkles
+document.querySelectorAll('#s6').forEach(s=>{for(let i=0;i<18;i++){const e=document.createElement('i');e.className='sp';e.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*2.5}s`;s.appendChild(e)}});
+// music
+let fade;function play(){au.volume=0;au.play().then(()=>{clearInterval(fade);fade=setInterval(()=>{au.volume=Math.min(.5,au.volume+.02);if(au.volume>=.5)clearInterval(fade)},150)}).catch(()=>{});}
+const mu=$('#mu');function ui(){mu.textContent=au.paused?'▶':'♪'}
+mu.onclick=()=>{au.paused?play():au.pause();setTimeout(ui,100)};au.onplay=au.onpause=ui;
+// open book
+$('#book').onclick=()=>{const b=$('#book');if(b.classList.contains('open'))return;b.classList.add('open');play();pt.style.display='block';mu.style.display='block';
+setTimeout(()=>{m.classList.add('on');$('#bk').classList.add('out');setTimeout(()=>$('#bk').style.display='none',1200);io.observe&&document.querySelectorAll('.s').forEach(s=>io.observe(s))},1700)};
+// reveal + typing
+let typed=0;function type(el,t,cb){let i=0;const k=setInterval(()=>{el.textContent=t.slice(0,++i);if(i>=t.length){clearInterval(k);cb&&cb()}},90)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');if(e.target.id==='s2'&&!typed){typed=1;type($('#n1'),'Anshika Vireshwar',()=>type($('#n2'),'Aishmeet Singh'))}}}),{threshold:.25});
+// countdown
+const T=new Date('2026-12-20T10:00:00+05:30');const cd=$('#cd');
+function tick(){let d=Math.max(0,T-Date.now())/1000;const v=[[d/86400,'Days'],[d/3600%24,'Hours'],[d/60%60,'Mins'],[d%60,'Secs']];cd.innerHTML=v.map(x=>`<div>${String(Math.floor(x[0])).padStart(2,'0')}<small>${x[1]}</small></div>`).join('')}
+tick();setInterval(tick,1000);
+$('#cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Anshika & Aishmeet – Wedding')+'&dates=20261220T100000/20261220T150000&ctz=Asia/Kolkata&location='+encodeURIComponent('Gurudwara Singh Sabha, Punjabi Bagh, New Delhi')+'&details='+encodeURIComponent('Pheras at 10:00 AM. With love, the Yadav’s and Kharbanda families.');
+// tassel
+const pap=$('#pap'),tw=$('#tw');let sy=null;
+function openScroll(){pap.classList.add('o');$('#fg').style.display='none';$('#th').style.opacity=0;tw.style.transform='translateY(8px)'}
+tw.addEventListener('pointerdown',e=>{sy=e.clientY;tw.setPointerCapture(e.pointerId)});
+tw.addEventListener('pointermove',e=>{if(sy!==null){const d=Math.max(0,Math.min(50,e.clientY-sy));tw.style.transform=`translateY(${d}px)`;if(d>35){sy=null;openScroll()}}});
+tw.addEventListener('pointerup',()=>{if(sy!==null){sy=null;pap.classList.contains('o')?pap.classList.remove('o'):openScroll()}});
+// 3D carousel
+const car=$('#car'),cs=[...car.children];
+function r3(){const c=car.getBoundingClientRect(),mid=c.left+c.width/2;cs.forEach(x=>{const b=x.getBoundingClientRect(),o=(b.left+b.width/2-mid)/b.width;x.style.transform=`rotateY(${-o*32}deg) scale(${1-Math.min(1,Math.abs(o))*.1})`;x.style.opacity=1-Math.min(.5,Math.abs(o)*.4)})}
+let rq;car.addEventListener('scroll',()=>{if(!rq)rq=requestAnimationFrame(()=>{rq=0;r3()})},{passive:true});addEventListener('resize',r3);r3();setTimeout(r3,2000);
+// locations
+const L=[{n:'Hotel Aman Deluxe',s:'Saturday, 19th December 2026 · Haldi & Mehndi · 4:00 PM',a:'Hotel Aman Deluxe',u:'https://share.google/O8GkAkBt1hdJDQaQg'},{n:'Gurudwara Singh Sabha',s:'Sunday, 20th December 2026 · Wedding & Pheras · 10:00 AM',a:'Gurudwara Singh Sabha, Punjabi Bagh, New Delhi',u:'https://share.google/Xlgd0RpDk6ojsHfF8'},{n:'La Stella Banquet',s:'Sunday, 20th December 2026 · Banquet Venue',a:'La Stella, Moti Nagar, New Delhi',u:'https://share.google/EVz50kii7qsM4ir9S'}];
+const map=`<svg viewBox="0 0 300 130"><rect width="300" height="130" fill="#eadfc8"/><path d="M0 90Q80 60 150 80T300 50" stroke="#fff" stroke-width="14" fill="none"/><path d="M60 0L90 130M210 0L180 130" stroke="#fff" stroke-width="8"/><rect x="215" y="85" width="60" height="30" rx="6" fill="#bcd8a2"/><rect x="20" y="15" width="50" height="30" rx="6" fill="#bcd8a2"/><path d="M150 28c-14 0-22 10-22 21 0 15 22 38 22 38s22-23 22-38c0-11-8-21-22-21z" fill="#6e1f2f" stroke="#c9a24a" stroke-width="2"/><circle cx="150" cy="49" r="8" fill="#f3dc9a"/></svg>`;
+$('#loc').innerHTML=L.map((l,i)=>`<div class="lc"><a class="mp" href="${l.u}" target="_blank" rel="noopener" aria-label="Open map">${map}</a><h3>${l.n}</h3><p><b>${l.s}</b><br>${l.a}</p><a class="btn" href="${l.u}" target="_blank" rel="noopener">Get Directions</a><button class="btn l" data-i="${i}">Copy Address</button></div>`).join('');
+$('#loc').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=L[b.dataset.i].a;
+const ok=()=>toast('Address copied ✓');if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,()=>fb(t));else fb(t);
+function fb(t){const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();try{document.execCommand('copy');ok()}catch(_){toast('Please copy manually')}x.remove()}};
+</script></body></html>
